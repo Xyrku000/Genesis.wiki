@@ -1,0 +1,19 @@
+sinaiticus codexsinaiticus.org
+alexandrinus
+vaticanus
+ephraemi rescriptus
+cottonianus
+ambrosiano a 147
+colberto sarravianus
+leipzig
+vienna
+coislinianus
+marchalianus
+veronensis
+turicensis
+londinensis
+basiliano vaticanus
+venetus
+washingtonianus
+freer
+tischendorfianus
