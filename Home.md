@@ -8,6 +8,6 @@ It is going to be word-for-word, as literal as possible. I want there to be a fi
 
 I may make a Lojban version at some point, but for now I don't know Lojban so it will be in English. I also don't know Hebrew or Greek, but, oh well, I am good at researching things.
 
-I want to visit the University of Pennsylvania and see the legendary CATSS.
+I want to visit the University of Pennsylvania and see the legendary CATSS. I love the NETS.
 
 It is going to be a lot of work-in-progress. Version control is necessary.
